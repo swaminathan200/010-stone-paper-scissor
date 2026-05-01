@@ -1,0 +1,17 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+img{
+    width: 13rem;
+    height: 13rem;
+}
+#buttons{
+    
+    display: flex;
+    column-gap: 10rem;
+    align-items: end;
+    height:20rem;
+   
+}
+
